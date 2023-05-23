@@ -14,7 +14,7 @@ Welcome to the Triplanner diary!
 
 31.01.23- חיבור אפליקציה לשרת
 
-14.02.23-login+ singup+reset password
+14.02.23-login+ signup+reset password
 
 28.02.23- מסך פרטים אישיים של המשתמש חדש ושמירה במסד נתונים
 
